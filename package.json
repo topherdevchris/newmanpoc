@@ -1,0 +1,20 @@
+{
+  "name": "d-newman-site",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Clean Gatsby starter for Willow Wellness (Netlify-ready)",
+  "scripts": {
+    "develop": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.13.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
