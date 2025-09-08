@@ -4,8 +4,12 @@ yarn-debig.log*
 yarn-error.log*
 
 # Build output
-public/
+dist/
+build/
 .cache/
+.next/
+out/
+public/
 
 # Enf files
 .env
@@ -16,6 +20,7 @@ public/
 
 # macOS system files
 .DS_Store
+Thumbs.db
 
 # Logs
 *.log
