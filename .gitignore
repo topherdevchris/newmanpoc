@@ -1,0 +1,21 @@
+node_modules
+npm-debug.log*
+yarn-debig.log*
+yarn-error.log*
+
+# Build output
+public/
+.cache/
+
+# Enf files
+.env
+.env.*.local
+
+# VS Code
+.vscode/*
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
